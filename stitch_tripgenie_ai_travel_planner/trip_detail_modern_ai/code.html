@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TripGenie - Chiang Mai Trip Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#3B82F6", // Electric Blue
+                        "secondary": "#8B5CF6", // Vibrant Purple
+                        "on-surface": "#1E293B",
+                        "on-surface-variant": "#64748B",
+                        "surface": "#F8FAFC",
+                        "background": "#F1F5F9",
+                        "outline-variant": "#E2E8F0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "1rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-padding": "20px",
+                        "stack-gap-md": "16px",
+                        "stack-gap-lg": "24px",
+                        "grid-gutter": "16px",
+                        "stack-gap-sm": "8px",
+                        "section-margin": "32px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "price-display": ["22px", {"lineHeight": "22px", "fontWeight": "700"}],
+                        "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #F8FAFC;
+        }
+        .nebula-glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+        }
+        .hero-gradient {
+            background: linear-gradient(to top, rgba(59, 130, 246, 0.8), rgba(139, 92, 246, 0.4), transparent);
+        }
+        .price-glow {
+            text-shadow: 0 0 10px rgba(59, 130, 246, 0.3);
+        }
+        .button-glow {
+            box-shadow: 0 10px 25px -5px rgba(139, 92, 246, 0.4);
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Hero Header -->
+<header class="relative w-full h-[320px] overflow-hidden">
+<img alt="Chiang Mai" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6_RmQSzzUI6quzgv0pcqxHjZvyYhWO2fiJaZ8GyI-CWwE62F2eR27CCNiTIWPGGjmUCHAshRfE11iHZr6GJoMDW5UKDUtf3wEzt0XeEU8cs1HuVp7tL8L71LruzdRolkN_NE4x4FEmkHTt7IueYNuY9PcuXGjy5Ca68r3d5mPd4aWv4j0MEcqQyzTvWozreeQtUfK3CEAy_OM2lNdw0msz5gA680RIPVSAKsZgHLQeyA7YVe5zDUk"/>
+<div class="absolute inset-0 hero-gradient"></div>
+<!-- Top Controls -->
+<div class="absolute top-0 left-0 w-full px-container-padding py-stack-gap-md flex justify-between items-center z-10">
+<button class="w-10 h-10 flex items-center justify-center nebula-glass rounded-full text-on-surface transition-transform active:scale-90">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center nebula-glass rounded-full text-on-surface transition-transform active:scale-90">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+<!-- Banner Text -->
+<div class="absolute bottom-0 left-0 w-full px-container-padding pb-stack-gap-lg">
+<h1 class="text-[28px] font-bold text-white mb-1 drop-shadow-md">ทริปเชียงใหม่ · 3 วัน 2 คืน</h1>
+<p class="font-medium text-white/90 drop-shadow-md">3–5 ก.ค. 2026</p>
+</div>
+</header>
+<main class="px-container-padding -mt-6 relative z-20 pb-32">
+<!-- Map Preview Card -->
+<section class="mb-stack-gap-lg">
+<div class="nebula-glass rounded-2xl overflow-hidden">
+<div class="p-4 border-b border-white/40 flex justify-between items-center">
+<h2 class="font-headline-md text-headline-md">สถานที่ในทริป</h2>
+<span class="text-primary font-bold text-sm">ดูแผนที่</span>
+</div>
+<div class="relative h-32 bg-slate-100">
+<img alt="Map of Chiang Mai" class="w-full h-full object-cover opacity-60 grayscale-[0.5]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByiYW9eHuA-zwNRiBsr8cODwfFrQxvAQ3K3h9M5xVMwBBdNfCNovDdsmv7smi9OA7MVdFWvfs3nc1a_zKSxtG0f_ou4x_-hpSzOn06yXOJhb4c9J0iMJuXrPBKkaMPQ1yF9HAiuJs988McfzWu7jP6vR2FiTPi_-8VU7mUcKM4qRF4JplCKa49rz2N2rMLZmG2gt1GAQQfgMACdIJVMQnEXmQIqiFTT7SZtVL8QN45nwihUFoJaJwt"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="absolute top-1/4 left-1/3 text-primary drop-shadow-lg"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">location_on</span></div>
+<div class="absolute bottom-1/3 right-1/4 text-primary drop-shadow-lg"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">location_on</span></div>
+<div class="absolute top-1/2 left-1/2 text-secondary drop-shadow-lg"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">hotel</span></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Flights Section -->
+<section class="mb-stack-gap-lg">
+<div class="flex items-center gap-2 mb-stack-gap-sm">
+<span class="material-symbols-outlined text-primary">flight</span>
+<h2 class="font-headline-md text-headline-md">เที่ยวบิน</h2>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Flight Card 1 -->
+<div class="nebula-glass p-4 flex justify-between items-center rounded-2xl">
+<div class="flex gap-4 items-center">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">flight_takeoff</span>
+</div>
+<div>
+<p class="text-[12px] font-bold text-on-surface-variant uppercase tracking-wide">ขาไป · Thai Sky</p>
+<p class="font-bold text-on-surface">BKK → CNX</p>
+<p class="text-sm text-on-surface-variant">3 ก.ค. 12:45</p>
+</div>
+</div>
+<p class="text-lg font-bold text-primary price-glow">฿900</p>
+</div>
+<!-- Flight Card 2 -->
+<div class="nebula-glass p-4 flex justify-between items-center rounded-2xl">
+<div class="flex gap-4 items-center">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">flight_land</span>
+</div>
+<div>
+<p class="text-[12px] font-bold text-on-surface-variant uppercase tracking-wide">ขากลับ · Siam Airways</p>
+<p class="font-bold text-on-surface">CNX → BKK</p>
+<p class="text-sm text-on-surface-variant">5 ก.ค. 18:00</p>
+</div>
+</div>
+<p class="text-lg font-bold text-primary price-glow">฿1,200</p>
+</div>
+</div>
+</section>
+<!-- Accomodation Section -->
+<section class="mb-stack-gap-lg">
+<div class="flex items-center gap-2 mb-stack-gap-sm">
+<span class="material-symbols-outlined text-primary">hotel</span>
+<h2 class="font-headline-md text-headline-md">ที่พัก</h2>
+</div>
+<div class="nebula-glass rounded-2xl overflow-hidden">
+<div class="relative h-48 w-full">
+<img alt="Nimman Boutique Hotel" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnNNgJXma2w-WpOFbREDHYIkczrR05q3Nd-stjdof9H5yWa0qqGV6aDYMX60wclSZnra7bfKK9mBlzuwZfOjCFBUAW3Du7iX7x2xU5EwBzRPuraw4NrNvkFQFRwCaUvlTGKz4awNLblkb_MimRcZl7Fb_1tbYon148IZszlNonKhgp_NtScBFMbNuiOV8jhT4I7qHfV090OdTmXonQ16kO59Qh2xtmmdlNGP46ieC2YTcjESP-8OtH"/>
+<div class="absolute top-3 right-3 nebula-glass px-2.5 py-1 rounded-lg flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary scale-75" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-surface text-sm">4.9</span>
+</div>
+</div>
+<div class="p-4">
+<h3 class="font-bold text-xl mb-2">Nimman Boutique Hotel</h3>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="px-3 py-1 rounded-full bg-slate-100 text-on-surface-variant text-[11px] font-bold uppercase tracking-wider">Wifi</span>
+<span class="px-3 py-1 rounded-full bg-slate-100 text-on-surface-variant text-[11px] font-bold uppercase tracking-wider">Pool</span>
+<span class="px-3 py-1 rounded-full bg-slate-100 text-on-surface-variant text-[11px] font-bold uppercase tracking-wider">Breakfast</span>
+<span class="px-3 py-1 rounded-full bg-slate-100 text-on-surface-variant text-[11px] font-bold uppercase tracking-wider">Spa</span>
+</div>
+<div class="bg-blue-50/50 p-3 rounded-xl mb-4 border-l-4 border-primary">
+<p class="text-sm italic text-slate-600">"ห้องสะอาด พนักงานบริการดีมาก"</p>
+</div>
+<div class="flex justify-between items-end border-t border-white/60 pt-4">
+<p class="text-on-surface-variant text-[13px]">฿1,000/คืน × 3 คืน</p>
+<p class="text-xl font-bold text-primary price-glow">฿3,000</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Activities Section -->
+<section class="mb-stack-gap-lg">
+<div class="flex items-center gap-2 mb-stack-gap-sm">
+<span class="material-symbols-outlined text-primary">local_activity</span>
+<h2 class="font-headline-md text-headline-md">กิจกรรม</h2>
+</div>
+<div class="nebula-glass p-4 flex justify-between items-center rounded-2xl">
+<div class="flex gap-4 items-center">
+<div class="w-10 h-10 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">confirmation_number</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Lanna Music Festival</p>
+<p class="text-sm text-on-surface-variant">5 ก.ค. 18:00</p>
+</div>
+</div>
+<p class="text-lg font-bold text-primary price-glow">฿500</p>
+</div>
+</section>
+<!-- Price Breakdown Card -->
+<section class="mb-stack-gap-lg">
+<div class="nebula-glass p-6 space-y-4 rounded-2xl">
+<h2 class="text-[11px] font-bold text-on-surface-variant uppercase tracking-[0.1em]">สรุปค่าใช้จ่าย</h2>
+<div class="space-y-2">
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">เที่ยวบิน</span>
+<span class="font-semibold">฿2,100</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">ที่พัก</span>
+<span class="font-semibold">฿3,000</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant">กิจกรรม</span>
+<span class="font-semibold">฿500</span>
+</div>
+</div>
+<div class="pt-4 border-t-2 border-dashed border-slate-200 flex justify-between items-center">
+<span class="font-bold text-lg">รวมทั้งหมด</span>
+<span class="text-2xl font-extrabold text-secondary price-glow">฿5,600</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom -->
+<div class="fixed bottom-0 left-0 w-full px-container-padding py-6 nebula-glass border-t border-white/50 z-50 flex gap-4">
+<button class="h-14 px-6 rounded-2xl nebula-glass flex items-center justify-center text-on-surface-variant transition-transform active:scale-90 border-slate-200">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="flex-1 h-14 bg-gradient-to-r from-primary to-secondary text-white rounded-2xl font-bold text-lg flex items-center justify-center gap-2 button-glow transition-all active:scale-[0.98]">
+            บันทึกทริปนี้
+            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</body></html>

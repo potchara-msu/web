@@ -1,0 +1,484 @@
+[
+  {
+    "review_id": "rev-1002",
+    "user_id": "u012",
+    "target_id": "h-046",
+    "target_type": "HOTEL",
+    "rating": 5,
+    "comment": "Breakfast was delicious.",
+    "timestamp": "2025-05-14T06:10:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-1005",
+    "user_id": "u012",
+    "target_id": "h-009",
+    "target_type": "HOTEL",
+    "rating": 3,
+    "comment": "Breakfast was disappointing.",
+    "timestamp": "2025-05-14T15:28:00Z",
+    "images": [
+      "https://placehold.co/200x200?text=Review5"
+    ]
+  },
+  {
+    "review_id": "rev-1008",
+    "user_id": "u012",
+    "target_id": "h-050",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "Pool area is fantastic.",
+    "timestamp": "2025-02-22T23:34:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-1010",
+    "user_id": "u002",
+    "target_id": "h-002",
+    "target_type": "HOTEL",
+    "rating": 2,
+    "comment": "AC was not working.",
+    "timestamp": "2025-04-19T11:58:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-1017",
+    "user_id": "u002",
+    "target_id": "h-044",
+    "target_type": "HOTEL",
+    "rating": 5,
+    "comment": "Great location, close to everything.",
+    "timestamp": "2025-08-08T21:05:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2001",
+    "user_id": "u013",
+    "target_id": "h-001",
+    "target_type": "HOTEL",
+    "rating": 5,
+    "comment": "ห้องสะอาด พนักงานบริการดีมาก",
+    "timestamp": "2026-04-03T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2002",
+    "user_id": "u011",
+    "target_id": "h-001",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "สระว่ายน้ำดีมาก",
+    "timestamp": "2025-10-27T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2003",
+    "user_id": "u001",
+    "target_id": "h-002",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "ห้องเล็กไปนิด แต่โดยรวมโอเค",
+    "timestamp": "2025-12-11T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2004",
+    "user_id": "u007",
+    "target_id": "h-003",
+    "target_type": "HOTEL",
+    "rating": 5,
+    "comment": "สระว่ายน้ำดีมาก",
+    "timestamp": "2026-04-10T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2005",
+    "user_id": "u012",
+    "target_id": "h-003",
+    "target_type": "HOTEL",
+    "rating": 5,
+    "comment": "วิวสวย คุ้มราคา",
+    "timestamp": "2025-10-11T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2006",
+    "user_id": "u011",
+    "target_id": "h-008",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "เงียบสงบ เหมาะพักผ่อน",
+    "timestamp": "2025-09-09T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2007",
+    "user_id": "u013",
+    "target_id": "h-008",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "เช็คอินเร็ว ไม่ต้องรอนาน",
+    "timestamp": "2025-09-01T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2008",
+    "user_id": "u006",
+    "target_id": "h-009",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "อาหารเช้าอร่อย หลากหลาย",
+    "timestamp": "2026-01-17T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2009",
+    "user_id": "u005",
+    "target_id": "h-010",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "เช็คอินเร็ว ไม่ต้องรอนาน",
+    "timestamp": "2026-04-20T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2010",
+    "user_id": "u010",
+    "target_id": "h-010",
+    "target_type": "HOTEL",
+    "rating": 3,
+    "comment": "ห้องเล็กไปนิด แต่โดยรวมโอเค",
+    "timestamp": "2025-10-09T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2011",
+    "user_id": "u014",
+    "target_id": "h-011",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "สระว่ายน้ำดีมาก",
+    "timestamp": "2025-09-23T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2012",
+    "user_id": "u006",
+    "target_id": "h-011",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "เงียบสงบ เหมาะพักผ่อน",
+    "timestamp": "2026-02-15T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2013",
+    "user_id": "u009",
+    "target_id": "h-016",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "ห้องสะอาด พนักงานบริการดีมาก",
+    "timestamp": "2026-01-13T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2014",
+    "user_id": "u002",
+    "target_id": "h-016",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "อาหารเช้าอร่อย หลากหลาย",
+    "timestamp": "2026-02-26T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2015",
+    "user_id": "u009",
+    "target_id": "h-021",
+    "target_type": "HOTEL",
+    "rating": 5,
+    "comment": "อาหารเช้าอร่อย หลากหลาย",
+    "timestamp": "2025-09-26T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2016",
+    "user_id": "u008",
+    "target_id": "h-021",
+    "target_type": "HOTEL",
+    "rating": 5,
+    "comment": "ห้องสะอาด พนักงานบริการดีมาก",
+    "timestamp": "2025-09-25T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2017",
+    "user_id": "u007",
+    "target_id": "h-022",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "อาหารเช้าอร่อย หลากหลาย",
+    "timestamp": "2026-02-10T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2018",
+    "user_id": "u008",
+    "target_id": "h-022",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "สระว่ายน้ำดีมาก",
+    "timestamp": "2025-11-27T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2019",
+    "user_id": "u006",
+    "target_id": "h-029",
+    "target_type": "HOTEL",
+    "rating": 3,
+    "comment": "สระว่ายน้ำดีมาก",
+    "timestamp": "2025-08-26T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2020",
+    "user_id": "u005",
+    "target_id": "h-029",
+    "target_type": "HOTEL",
+    "rating": 3,
+    "comment": "เงียบสงบ เหมาะพักผ่อน",
+    "timestamp": "2026-01-16T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2021",
+    "user_id": "u006",
+    "target_id": "h-038",
+    "target_type": "HOTEL",
+    "rating": 3,
+    "comment": "ทำเลดี เดินทางสะดวก",
+    "timestamp": "2026-02-25T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2022",
+    "user_id": "u004",
+    "target_id": "h-038",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "อาหารเช้าอร่อย หลากหลาย",
+    "timestamp": "2026-03-01T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2023",
+    "user_id": "u012",
+    "target_id": "h-041",
+    "target_type": "HOTEL",
+    "rating": 5,
+    "comment": "เงียบสงบ เหมาะพักผ่อน",
+    "timestamp": "2026-01-13T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2024",
+    "user_id": "u005",
+    "target_id": "h-041",
+    "target_type": "HOTEL",
+    "rating": 5,
+    "comment": "อาหารเช้าอร่อย หลากหลาย",
+    "timestamp": "2026-02-24T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2025",
+    "user_id": "u001",
+    "target_id": "h-044",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "วิวสวย คุ้มราคา",
+    "timestamp": "2025-12-31T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2026",
+    "user_id": "u009",
+    "target_id": "h-046",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "เงียบสงบ เหมาะพักผ่อน",
+    "timestamp": "2026-05-07T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2027",
+    "user_id": "u011",
+    "target_id": "h-050",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "เช็คอินเร็ว ไม่ต้องรอนาน",
+    "timestamp": "2026-03-31T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2028",
+    "user_id": "u010",
+    "target_id": "h-101",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "เงียบสงบ เหมาะพักผ่อน",
+    "timestamp": "2026-05-28T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2029",
+    "user_id": "u006",
+    "target_id": "h-101",
+    "target_type": "HOTEL",
+    "rating": 5,
+    "comment": "วิวสวย คุ้มราคา",
+    "timestamp": "2025-10-21T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2030",
+    "user_id": "u014",
+    "target_id": "h-102",
+    "target_type": "HOTEL",
+    "rating": 5,
+    "comment": "เช็คอินเร็ว ไม่ต้องรอนาน",
+    "timestamp": "2026-01-25T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2031",
+    "user_id": "u007",
+    "target_id": "h-102",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "เช็คอินเร็ว ไม่ต้องรอนาน",
+    "timestamp": "2026-05-01T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2032",
+    "user_id": "u003",
+    "target_id": "h-103",
+    "target_type": "HOTEL",
+    "rating": 3,
+    "comment": "วิวสวย คุ้มราคา",
+    "timestamp": "2026-05-07T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2033",
+    "user_id": "u002",
+    "target_id": "h-103",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "อาหารเช้าอร่อย หลากหลาย",
+    "timestamp": "2025-12-30T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2034",
+    "user_id": "u010",
+    "target_id": "h-104",
+    "target_type": "HOTEL",
+    "rating": 3,
+    "comment": "อาหารเช้าอร่อย หลากหลาย",
+    "timestamp": "2025-11-02T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2035",
+    "user_id": "u008",
+    "target_id": "h-104",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "เช็คอินเร็ว ไม่ต้องรอนาน",
+    "timestamp": "2025-11-21T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2036",
+    "user_id": "u005",
+    "target_id": "h-105",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "ห้องสะอาด พนักงานบริการดีมาก",
+    "timestamp": "2025-10-27T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2037",
+    "user_id": "u013",
+    "target_id": "h-105",
+    "target_type": "HOTEL",
+    "rating": 5,
+    "comment": "อาหารเช้าอร่อย หลากหลาย",
+    "timestamp": "2026-04-14T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2038",
+    "user_id": "u011",
+    "target_id": "h-106",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "ทำเลดี เดินทางสะดวก",
+    "timestamp": "2026-01-19T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2039",
+    "user_id": "u009",
+    "target_id": "h-106",
+    "target_type": "HOTEL",
+    "rating": 3,
+    "comment": "ทำเลดี เดินทางสะดวก",
+    "timestamp": "2026-03-07T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2040",
+    "user_id": "u008",
+    "target_id": "h-107",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "เช็คอินเร็ว ไม่ต้องรอนาน",
+    "timestamp": "2025-11-06T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2041",
+    "user_id": "u005",
+    "target_id": "h-107",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "เงียบสงบ เหมาะพักผ่อน",
+    "timestamp": "2026-02-05T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2042",
+    "user_id": "u002",
+    "target_id": "h-108",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "อาหารเช้าอร่อย หลากหลาย",
+    "timestamp": "2025-10-14T00:00:00Z",
+    "images": []
+  },
+  {
+    "review_id": "rev-2043",
+    "user_id": "u007",
+    "target_id": "h-108",
+    "target_type": "HOTEL",
+    "rating": 4,
+    "comment": "ทำเลดี เดินทางสะดวก",
+    "timestamp": "2026-02-22T00:00:00Z",
+    "images": []
+  }
+]

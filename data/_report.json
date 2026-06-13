@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-06-13T00:00:00Z",
+  "scope_cities": [
+    "Bangkok",
+    "Chiang Mai",
+    "Phuket"
+  ],
+  "counts": {
+    "flights": 66,
+    "hotels": 24,
+    "events": 58,
+    "reviews": 48
+  },
+  "flights_per_route": {
+    "Chiang Mai": 22,
+    "Phuket": 22,
+    "Bangkok": 22
+  },
+  "hotels_per_city": {
+    "Bangkok": 11,
+    "Phuket": 6,
+    "Chiang Mai": 7
+  },
+  "events_per_city": {
+    "Bangkok": 43,
+    "Phuket": 7,
+    "Chiang Mai": 8
+  },
+  "all_flights_future": true,
+  "all_events_future": true
+}

@@ -1,0 +1,698 @@
+[
+  {
+    "event_id": "ev-019",
+    "title": "Music Festival 2026",
+    "date": "2026-06-23T00:00:00Z",
+    "location": "Central World",
+    "ticket_price": 200,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7948,
+      100.5296
+    ]
+  },
+  {
+    "event_id": "ev-106",
+    "title": "Old Town Street Festival",
+    "date": "2026-07-03T18:00:00Z",
+    "location": "Phuket Convention Center",
+    "city": "Phuket",
+    "ticket_price": 800,
+    "coordinates": [
+      7.8981,
+      98.4381
+    ]
+  },
+  {
+    "event_id": "ev-007",
+    "title": "Pet Expo 2026",
+    "date": "2026-07-07T00:00:00Z",
+    "location": "Union Hall",
+    "ticket_price": 1500,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7385,
+      100.496
+    ]
+  },
+  {
+    "event_id": "ev-023",
+    "title": "Blockchain Expo 2027",
+    "date": "2026-07-08T00:00:00Z",
+    "location": "Central World",
+    "ticket_price": 5000,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7594,
+      100.5077
+    ]
+  },
+  {
+    "event_id": "ev-013",
+    "title": "Book Launch 2026",
+    "date": "2026-07-11T00:00:00Z",
+    "location": "Central World",
+    "ticket_price": 5000,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7298,
+      100.4828
+    ]
+  },
+  {
+    "event_id": "ev-016",
+    "title": "Yoga Retreat 2027",
+    "date": "2026-07-15T19:00:00Z",
+    "location": "True Digital Park",
+    "ticket_price": 100,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7477,
+      100.5148
+    ]
+  },
+  {
+    "event_id": "ev-021",
+    "title": "Art Exhibition 2027",
+    "date": "2026-07-16T00:00:00Z",
+    "location": "QSNCC",
+    "ticket_price": 5000,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7528,
+      100.5075
+    ]
+  },
+  {
+    "event_id": "ev-030",
+    "title": "Book Launch 2027",
+    "date": "2026-07-16T00:00:00Z",
+    "location": "Chiang Mai Hall",
+    "ticket_price": 500,
+    "city": "Chiang Mai",
+    "coordinates": [
+      18.7655,
+      98.9673
+    ]
+  },
+  {
+    "event_id": "ev-039",
+    "title": "Startup Pitch 2027",
+    "date": "2026-07-18T00:00:00Z",
+    "location": "Thunder Dome",
+    "ticket_price": 990,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7863,
+      100.5416
+    ]
+  },
+  {
+    "event_id": "ev-001",
+    "title": "Art Exhibition 2026",
+    "date": "2026-07-28T18:00:00Z",
+    "location": "BITEC Bangna",
+    "ticket_price": 0,
+    "city": "Bangkok",
+    "coordinates": [
+      13.757,
+      100.5185
+    ]
+  },
+  {
+    "event_id": "ev-022",
+    "title": "Music Festival 2026",
+    "date": "2026-07-28T19:00:00Z",
+    "location": "Impact Arena",
+    "ticket_price": 200,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7196,
+      100.4983
+    ]
+  },
+  {
+    "event_id": "ev-009",
+    "title": "Blockchain Expo 2026",
+    "date": "2026-07-29T00:00:00Z",
+    "location": "Phuket Convention Center",
+    "ticket_price": 0,
+    "city": "Phuket",
+    "coordinates": [
+      7.9098,
+      98.4383
+    ]
+  },
+  {
+    "event_id": "ev-042",
+    "title": "Coding Bootcamp 2026",
+    "date": "2026-08-01T00:00:00Z",
+    "location": "BITEC Bangna",
+    "ticket_price": 500,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7861,
+      100.5242
+    ]
+  },
+  {
+    "event_id": "ev-026",
+    "title": "Car Show 2025",
+    "date": "2026-08-06T19:00:00Z",
+    "location": "Phuket Convention Center",
+    "ticket_price": 5000,
+    "city": "Phuket",
+    "coordinates": [
+      7.8754,
+      98.4175
+    ]
+  },
+  {
+    "event_id": "ev-044",
+    "title": "Blockchain Expo 2027",
+    "date": "2026-08-13T00:00:00Z",
+    "location": "Thunder Dome",
+    "ticket_price": 500,
+    "city": "Bangkok",
+    "coordinates": [
+      13.797,
+      100.511
+    ]
+  },
+  {
+    "event_id": "ev-017",
+    "title": "Startup Pitch 2025",
+    "date": "2026-08-15T19:00:00Z",
+    "location": "Union Hall",
+    "ticket_price": 990,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7557,
+      100.4762
+    ]
+  },
+  {
+    "event_id": "ev-014",
+    "title": "Pet Expo 2025",
+    "date": "2026-08-16T14:00:00Z",
+    "location": "BITEC Bangna",
+    "ticket_price": 100,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7087,
+      100.4763
+    ]
+  },
+  {
+    "event_id": "ev-047",
+    "title": "Book Launch 2027",
+    "date": "2026-08-20T19:00:00Z",
+    "location": "Chiang Mai Hall",
+    "ticket_price": 0,
+    "city": "Chiang Mai",
+    "coordinates": [
+      18.771,
+      99.0114
+    ]
+  },
+  {
+    "event_id": "ev-020",
+    "title": "Design Week 2025",
+    "date": "2026-08-22T14:00:00Z",
+    "location": "Union Hall",
+    "ticket_price": 2500,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7867,
+      100.5214
+    ]
+  },
+  {
+    "event_id": "ev-101",
+    "title": "Lanna Music Festival",
+    "date": "2026-08-23T10:00:00Z",
+    "location": "Chiang Mai Hall",
+    "city": "Chiang Mai",
+    "ticket_price": 1200,
+    "coordinates": [
+      18.7423,
+      98.9384
+    ]
+  },
+  {
+    "event_id": "ev-108",
+    "title": "Patong Jazz Night",
+    "date": "2026-08-28T10:00:00Z",
+    "location": "Phuket Convention Center",
+    "city": "Phuket",
+    "ticket_price": 1200,
+    "coordinates": [
+      7.9076,
+      98.4273
+    ]
+  },
+  {
+    "event_id": "ev-102",
+    "title": "Yi Peng Lantern Night",
+    "date": "2026-08-29T14:00:00Z",
+    "location": "Chiang Mai Hall",
+    "city": "Chiang Mai",
+    "ticket_price": 0,
+    "coordinates": [
+      18.8004,
+      98.9592
+    ]
+  },
+  {
+    "event_id": "ev-049",
+    "title": "Business Summit 2025",
+    "date": "2026-08-30T10:00:00Z",
+    "location": "Siam Paragon",
+    "ticket_price": 5000,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7533,
+      100.5267
+    ]
+  },
+  {
+    "event_id": "ev-104",
+    "title": "Nimman Art Walk",
+    "date": "2026-08-31T18:00:00Z",
+    "location": "Chiang Mai Hall",
+    "city": "Chiang Mai",
+    "ticket_price": 0,
+    "coordinates": [
+      18.7989,
+      99.0317
+    ]
+  },
+  {
+    "event_id": "ev-041",
+    "title": "AI Workshop 2026",
+    "date": "2026-09-28T00:00:00Z",
+    "location": "Impact Arena",
+    "ticket_price": 0,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7452,
+      100.5187
+    ]
+  },
+  {
+    "event_id": "ev-004",
+    "title": "Yoga Retreat 2026",
+    "date": "2026-10-02T14:00:00Z",
+    "location": "Siam Paragon",
+    "ticket_price": 500,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7679,
+      100.4819
+    ]
+  },
+  {
+    "event_id": "ev-048",
+    "title": "Art Exhibition 2026",
+    "date": "2026-10-02T18:00:00Z",
+    "location": "Siam Paragon",
+    "ticket_price": 0,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7815,
+      100.535
+    ]
+  },
+  {
+    "event_id": "ev-037",
+    "title": "Game Jam 2026",
+    "date": "2026-10-02T19:00:00Z",
+    "location": "Impact Arena",
+    "ticket_price": 100,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7069,
+      100.487
+    ]
+  },
+  {
+    "event_id": "ev-038",
+    "title": "Yoga Retreat 2026",
+    "date": "2026-10-04T19:00:00Z",
+    "location": "Central World",
+    "ticket_price": 2500,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7601,
+      100.5253
+    ]
+  },
+  {
+    "event_id": "ev-107",
+    "title": "Andaman Seafood Fest",
+    "date": "2026-10-06T14:00:00Z",
+    "location": "Phuket Convention Center",
+    "city": "Phuket",
+    "ticket_price": 0,
+    "coordinates": [
+      7.8896,
+      98.4254
+    ]
+  },
+  {
+    "event_id": "ev-024",
+    "title": "Blockchain Expo 2026",
+    "date": "2026-10-13T00:00:00Z",
+    "location": "QSNCC",
+    "ticket_price": 0,
+    "city": "Bangkok",
+    "coordinates": [
+      13.738,
+      100.5273
+    ]
+  },
+  {
+    "event_id": "ev-025",
+    "title": "Business Summit 2026",
+    "date": "2026-10-18T19:00:00Z",
+    "location": "Union Hall",
+    "ticket_price": 990,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7894,
+      100.5066
+    ]
+  },
+  {
+    "event_id": "ev-046",
+    "title": "E-sports Tournament 2025",
+    "date": "2026-10-23T14:00:00Z",
+    "location": "Chiang Mai Hall",
+    "ticket_price": 500,
+    "city": "Chiang Mai",
+    "coordinates": [
+      18.7433,
+      98.9732
+    ]
+  },
+  {
+    "event_id": "ev-043",
+    "title": "Startup Pitch 2026",
+    "date": "2026-10-24T14:00:00Z",
+    "location": "Thunder Dome",
+    "ticket_price": 2500,
+    "city": "Bangkok",
+    "coordinates": [
+      13.8044,
+      100.5052
+    ]
+  },
+  {
+    "event_id": "ev-103",
+    "title": "Chiang Mai Food Fair",
+    "date": "2026-10-26T10:00:00Z",
+    "location": "Chiang Mai Hall",
+    "city": "Chiang Mai",
+    "ticket_price": 800,
+    "coordinates": [
+      18.8331,
+      98.9818
+    ]
+  },
+  {
+    "event_id": "ev-035",
+    "title": "Film Festival 2026",
+    "date": "2026-10-28T00:00:00Z",
+    "location": "Siam Paragon",
+    "ticket_price": 5000,
+    "city": "Bangkok",
+    "coordinates": [
+      13.727,
+      100.4938
+    ]
+  },
+  {
+    "event_id": "ev-040",
+    "title": "Pet Expo 2026",
+    "date": "2026-10-29T14:00:00Z",
+    "location": "Thunder Dome",
+    "ticket_price": 990,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7336,
+      100.5004
+    ]
+  },
+  {
+    "event_id": "ev-005",
+    "title": "Book Launch 2026",
+    "date": "2026-11-14T10:00:00Z",
+    "location": "Impact Arena",
+    "ticket_price": 100,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7367,
+      100.4728
+    ]
+  },
+  {
+    "event_id": "ev-003",
+    "title": "Book Launch 2026",
+    "date": "2026-11-15T14:00:00Z",
+    "location": "Thunder Dome",
+    "ticket_price": 2500,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7255,
+      100.5183
+    ]
+  },
+  {
+    "event_id": "ev-006",
+    "title": "Book Launch 2026",
+    "date": "2026-11-19T00:00:00Z",
+    "location": "BITEC Bangna",
+    "ticket_price": 2500,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7849,
+      100.5125
+    ]
+  },
+  {
+    "event_id": "ev-050",
+    "title": "Business Summit 2026",
+    "date": "2026-11-21T00:00:00Z",
+    "location": "Union Hall",
+    "ticket_price": 5000,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7115,
+      100.547
+    ]
+  },
+  {
+    "event_id": "ev-036",
+    "title": "Game Jam 2025",
+    "date": "2026-11-23T10:00:00Z",
+    "location": "True Digital Park",
+    "ticket_price": 0,
+    "city": "Bangkok",
+    "coordinates": [
+      13.792,
+      100.5284
+    ]
+  },
+  {
+    "event_id": "ev-028",
+    "title": "Design Week 2026",
+    "date": "2026-11-27T00:00:00Z",
+    "location": "Chiang Mai Hall",
+    "ticket_price": 1500,
+    "city": "Chiang Mai",
+    "coordinates": [
+      18.801,
+      98.9628
+    ]
+  },
+  {
+    "event_id": "ev-012",
+    "title": "Tech Conference 2025",
+    "date": "2026-12-02T18:00:00Z",
+    "location": "True Digital Park",
+    "ticket_price": 100,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7156,
+      100.547
+    ]
+  },
+  {
+    "event_id": "ev-027",
+    "title": "AI Workshop 2026",
+    "date": "2026-12-07T18:00:00Z",
+    "location": "Union Hall",
+    "ticket_price": 200,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7829,
+      100.5039
+    ]
+  },
+  {
+    "event_id": "ev-018",
+    "title": "Book Launch 2025",
+    "date": "2026-12-11T10:00:00Z",
+    "location": "Impact Arena",
+    "ticket_price": 200,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7956,
+      100.5378
+    ]
+  },
+  {
+    "event_id": "ev-045",
+    "title": "Marketing Seminar 2025",
+    "date": "2026-12-13T10:00:00Z",
+    "location": "Siam Paragon",
+    "ticket_price": 0,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7147,
+      100.4947
+    ]
+  },
+  {
+    "event_id": "ev-033",
+    "title": "Film Festival 2025",
+    "date": "2026-12-24T14:00:00Z",
+    "location": "Phuket Convention Center",
+    "ticket_price": 100,
+    "city": "Phuket",
+    "coordinates": [
+      7.8368,
+      98.3831
+    ]
+  },
+  {
+    "event_id": "ev-105",
+    "title": "Phuket Beach Run",
+    "date": "2026-12-27T10:00:00Z",
+    "location": "Phuket Convention Center",
+    "city": "Phuket",
+    "ticket_price": 0,
+    "coordinates": [
+      7.9269,
+      98.3531
+    ]
+  },
+  {
+    "event_id": "ev-010",
+    "title": "Charity Run 2026",
+    "date": "2026-12-28T00:00:00Z",
+    "location": "Thunder Dome",
+    "ticket_price": 2500,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7799,
+      100.5177
+    ]
+  },
+  {
+    "event_id": "ev-002",
+    "title": "Blockchain Expo 2026",
+    "date": "2026-12-30T00:00:00Z",
+    "location": "Impact Arena",
+    "ticket_price": 0,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7389,
+      100.5215
+    ]
+  },
+  {
+    "event_id": "ev-032",
+    "title": "AI Workshop 2026",
+    "date": "2027-01-27T00:00:00Z",
+    "location": "BITEC Bangna",
+    "ticket_price": 0,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7294,
+      100.5212
+    ]
+  },
+  {
+    "event_id": "ev-015",
+    "title": "Coding Bootcamp 2026",
+    "date": "2027-01-31T00:00:00Z",
+    "location": "Central World",
+    "ticket_price": 1500,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7538,
+      100.5368
+    ]
+  },
+  {
+    "event_id": "ev-011",
+    "title": "Design Week 2026",
+    "date": "2027-02-02T00:00:00Z",
+    "location": "Thunder Dome",
+    "ticket_price": 990,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7347,
+      100.5182
+    ]
+  },
+  {
+    "event_id": "ev-034",
+    "title": "Science Fair 2026",
+    "date": "2027-02-12T00:00:00Z",
+    "location": "QSNCC",
+    "ticket_price": 0,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7606,
+      100.4934
+    ]
+  },
+  {
+    "event_id": "ev-008",
+    "title": "Startup Pitch 2026",
+    "date": "2027-02-17T00:00:00Z",
+    "location": "Central World",
+    "ticket_price": 5000,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7739,
+      100.5029
+    ]
+  },
+  {
+    "event_id": "ev-031",
+    "title": "Book Launch 2026",
+    "date": "2027-02-28T00:00:00Z",
+    "location": "Thunder Dome",
+    "ticket_price": 990,
+    "city": "Bangkok",
+    "coordinates": [
+      13.7603,
+      100.4656
+    ]
+  },
+  {
+    "event_id": "ev-029",
+    "title": "Business Summit 2026",
+    "date": "2027-03-17T00:00:00Z",
+    "location": "Union Hall",
+    "ticket_price": 990,
+    "city": "Bangkok",
+    "coordinates": [
+      13.714,
+      100.4804
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "city": "Bangkok",
+    "airport": "BKK",
+    "coordinates": [
+      13.7563,
+      100.5018
+    ]
+  },
+  {
+    "city": "Chiang Mai",
+    "airport": "CNX",
+    "coordinates": [
+      18.7883,
+      98.9853
+    ]
+  },
+  {
+    "city": "Phuket",
+    "airport": "HKT",
+    "coordinates": [
+      7.8804,
+      98.3923
+    ]
+  }
+]
